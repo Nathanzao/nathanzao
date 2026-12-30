@@ -35,6 +35,7 @@
   <li><a href="https://github.com/Nathanzao/ED-I">Estruturas de Dados I</a> — Material da primeira disciplina de estruturas de dados.</li>
   <li><a href="https://github.com/Nathanzao/ED-II">Estruturas de Dados II</a> — Continuação dos estudos de estruturas de dados.</li>
   <li><a href="https://github.com/Nathanzao/POO">Programação Orientada a Objetos</a> — Exercícios da disciplina.</li>
+  <li><a href="https://github.com/Nathanzao/PDI">Processamento Digital de Imagens</a> — Trabalho e exercícios da disciplina de Processamento Digital de Imagens.</li>
   <li><a href="https://github.com/Nathanzao/Linguagens-de-Programa-o">Linguagens de Programação</a> — Trabalhos da disciplina de linguagens de programação.</li>
 </ul>
 
