@@ -21,6 +21,7 @@
 <h3 align="left">O que estou investigando no TCC</h3>
 
 <p>Um bloco de um modelo treinado com texto pode ajudar outro modelo a reconhecer imagens? Essa é a pergunta que estou explorando com um <strong>Vision Transformer (ViT)</strong> e um bloco do <strong>LLaMA</strong>.</p>
+<p>Confira o repositório do projeto: <a href="https://github.com/Nathanzao/ViT-TransformerLLaMAFrozen" target="_blank" rel="noreferrer"><strong>ViT-TransformerLLaMAFrozen</strong></a>.</p>
 
 <h3 align="left">Mapa dos meus repositórios</h3>
 
