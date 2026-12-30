@@ -108,8 +108,3 @@
 <hr/>
 
 <a href="https://wakatime.com/@Nathanzao" title="Data update every midnight"><img src="https://wakatime.com/badge/user/08e276c7-e836-41e6-bac8-ed132d6ef681.svg?style=for-the-badge" alt="Wakatime weekly coding activity Tracker" /></a>
-
-<h3 align="left">📊 Minhas Estatísticas no GitHub:</h3>
-<p align="center">
-  <img height="180em" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathanzao&layout=compact&langs_count=7&theme=dracula"/>
-</p>
