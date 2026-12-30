@@ -24,17 +24,12 @@
 
 <h3 align="left">Mapa dos meus repositórios</h3>
 
-<h4>Projetos e aplicações</h4>
-
-<ul>
-  <li><a href="https://github.com/Nathanzao/CalculadoraLazarus">Calculadora Lazarus</a> — Calculadora desenvolvida no Lazarus.</li>
-  <li><a href="https://github.com/Nathanzao/Trabalho-POO">Trabalho de POO</a> — Projeto da disciplina de Programação Orientada a Objetos.</li>
-</ul>
-
 <h4>Algoritmos e programação</h4>
 
 <ul>
   <li><a href="https://github.com/Nathanzao/ATP-I">Algoritmos e Técnicas de Programação I</a> — Listas do primeiro semestre, com enunciados e soluções.</li>
+  <li><a href="https://github.com/Nathanzao/CalculadoraLazarus">Calculadora Lazarus</a> — Calculadora desenvolvida no Lazarus.</li>
+  <li><a href="https://github.com/Nathanzao/Trabalho-POO">Trabalho de POO</a> — Projeto da disciplina de Programação Orientada a Objetos.</li>
   <li><a href="https://github.com/Nathanzao/ATP-II">Algoritmos e Técnicas de Programação II</a> — Continuação das listas no segundo semestre.</li>
   <li><a href="https://github.com/Nathanzao/ED-I">Estruturas de Dados I</a> — Material da primeira disciplina de estruturas de dados.</li>
   <li><a href="https://github.com/Nathanzao/ED-II">Estruturas de Dados II</a> — Continuação dos estudos de estruturas de dados.</li>
